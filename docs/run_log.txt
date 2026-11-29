@@ -1,6 +1,6 @@
     reddit: failed (HTTPError)
     homepage: failed (Error)
-  lululemon        2 sightings
+  lululemon        5 sightings
     reddit: failed (HTTPError)
   vuori            0 sightings
     reddit: failed (HTTPError)
@@ -37,7 +37,10 @@ Codes (confidence · % · last seen · where):
 
   LULULEMON
      24  VERIFIED            30%  10d ago  web search
-     24  SAVE                30%  10d ago  web search  ← NEW
+     24  SAVE                30%  10d ago  web search
+     24  CUTIE                 ?  10d ago  instagram (search)  ← NEW
+     24  LAURA15             15%  10d ago  instagram (search)  ← NEW
+     24  AAADSAVANNAH10        ?  10d ago  instagram (search)  ← NEW
 → Nordstrom Rack                 0 listings →   0 match your brands/style
 → Gilt                           0 listings →   0 match your brands/style
 → Nordstrom (sale)               0 listings →   0 match your brands/style
@@ -104,11 +107,11 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          198 listings →  93 match your brands/style
+→ Alo                          200 listings →  93 match your brands/style
 
 Top deals:
+  [85] Alo — Conquer 1/4 Zip Reform Long Sleeve - Limestone: $43 (was $108) @ Alo
   [85] Alo — Cargo Ripstop Trouser - Bone: $47 (was $118) @ Alo
-  [85] Alo — Elevate Waffle Long Sleeve Crew - Bone: $51 (was $128) @ Alo
   [85] Alo — Conquer Reform Long Sleeve With Hood - Bluestone: $54 (was $108) @ Alo
   [85] Alo — Triumph Restore Sweatpant - Black: $54 (was $108) @ Alo
   [85] Alo — Co-Op Pant (Long) - Charcoal Green: $55 (was $138) @ Alo
@@ -124,3 +127,4 @@ Top deals:
   [71] Ag — Reggie 360° Jean: $113 (was $225) @ AG Jeans
 
 Full report: docs/index.html
+Alerted on 1 new deal(s).
