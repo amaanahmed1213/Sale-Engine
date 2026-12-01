@@ -1,6 +1,6 @@
     reddit: failed (HTTPError)
     homepage: failed (Error)
-  lululemon        3 sightings
+  lululemon        1 sightings
     reddit: failed (HTTPError)
   vuori            0 sightings
     reddit: failed (HTTPError)
@@ -39,9 +39,7 @@ Codes (confidence · % · last seen · where):
      55  PRIVACY               ?   0d ago  brand homepage
 
   LULULEMON
-     39  SALEONSALE          30%   3d ago  tiktok (search)
-     24  VERIFIED            30%  10d ago  web search
-     24  UNLOCK              30%  10d ago  web search
+     37  SALEONSALE          30%   4d ago  tiktok (search)
 → Nordstrom Rack                 0 listings →   0 match your brands/style
 → Gilt                           0 listings →   0 match your brands/style
 → Nordstrom (sale)               0 listings →   0 match your brands/style
@@ -84,7 +82,7 @@ Call log:
   - navigating to "https://shop.lululemon.com/c/men-we-made-too-much/n1nrqwznskl", waiting until "domcontentloaded"
 
 → Vuori                          0 listings →   0 match your brands/style
-→ FRAME                         62 listings →  33 match your brands/style
+→ FRAME                         60 listings →  33 match your brands/style
 → rag & bone                     0 listings →   0 match your brands/style
 → AG Jeans                     475 listings → 335 match your brands/style
 → Theory                         0 listings →   0 match your brands/style
@@ -108,17 +106,13 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          203 listings →  94 match your brands/style
+→ Alo                          166 listings →  77 match your brands/style
 
 Top deals:
-  [85] Alo — Cargo Ripstop Trouser - Espresso: $47 (was $118) @ Alo
-  [85] Alo — Triumph Restore Sweatpant - Black: $54 (was $108) @ Alo
-  [85] Alo — Northstar Cargo Pant - Black: $74 (was $148) @ Alo
   [80] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [80] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [80] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [80] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
-  [77] Alo — Scholar Straight Leg Sweatpant - Mushroom Heather: $94 (was $188) @ Alo
   [72] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [72] Ag — Bryce Crew: $55 (was $78) @ AG Jeans
   [72] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
@@ -126,5 +120,9 @@ Top deals:
   [71] Ag — Reggie Jean: $113 (was $225) @ AG Jeans
   [71] Ag — Protégé Jean: $113 (was $225) @ AG Jeans
   [71] Ag — Tellis Jean: $113 (was $225) @ AG Jeans
+  [71] Ag — Tellis 360° Jean: $113 (was $225) @ AG Jeans
+  [71] Ag — Clint Jean: $118 (was $235) @ AG Jeans
+  [71] Ag — Everett Jean: $118 (was $235) @ AG Jeans
+  [64] Ag — Everett Linen Pant: $113 (was $225) @ AG Jeans
 
 Full report: docs/index.html
