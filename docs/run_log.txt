@@ -39,9 +39,9 @@ Codes (confidence · % · last seen · where):
      55  PRIVACY               ?   0d ago  brand homepage
 
   LULULEMON
-     33  SALEONSALE          30%   6d ago  tiktok (search)
+     31  SALEONSALE          30%   7d ago  tiktok (search)
      24  VERIFIED            30%  10d ago  web search
-     24  SAVE                30%  10d ago  web search
+     24  UNLOCK              30%  10d ago  web search
 → Nordstrom Rack                 0 listings →   0 match your brands/style
 → Gilt                           0 listings →   0 match your brands/style
 → Nordstrom (sale)               0 listings →   0 match your brands/style
@@ -108,14 +108,14 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          220 listings →  95 match your brands/style
+→ Alo                          242 listings → 100 match your brands/style
 
 Top deals:
   [71] Frame — Drawstring Linen Pants -- Rinse: $134 (was $268) @ FRAME
   [64] Alo — Chill Crew Neck Pullover - Mushroom: $75 (was $108) @ Alo
   [64] Alo — Conquer Reform Long Sleeve With Hood - Mushroom: $75 (was $108) @ Alo
-  [57] Frame — Long Sleeve Shirt Sweater -- Anthracite: $298 (was $498) @ FRAME
   [57] Frame — Lightweight Cashmere Blend Sweater -- Off White: $298 (was $498) @ FRAME
+  [57] Frame — Long Sleeve Shirt Sweater -- Anthracite: $298 (was $498) @ FRAME
   [53] Frame — Duo Fold Long Sleeve Crew -- Heather Olive Green: $34 (was $138) @ FRAME
   [50] Frame — Fine Gauge V-Neck Sweater -- Black: $313 (was $448) @ FRAME
   [49] Frame — Half Zip Pique Polo -- Pale Blue: $118 (was $198) @ FRAME
@@ -128,4 +128,3 @@ Top deals:
   [40] Frame — Heavyweight Classic Fit Tee -- Noir: $98 @ FRAME
 
 Full report: docs/index.html
-Alerted on 1 new deal(s).
