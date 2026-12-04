@@ -1,6 +1,6 @@
     reddit: failed (HTTPError)
     homepage: failed (Error)
-  lululemon        1 sightings
+  lululemon        3 sightings
     reddit: failed (HTTPError)
   vuori            0 sightings
     reddit: failed (HTTPError)
@@ -14,7 +14,7 @@
     reddit: failed (HTTPError)
   ralph lauren     0 sightings
     reddit: failed (HTTPError)
-  banana republic  0 sightings
+  banana republic  1 sightings
     reddit: failed (HTTPError)
   quince           0 sightings
     reddit: failed (HTTPError)
@@ -32,11 +32,16 @@
 
 Codes (confidence · % · last seen · where):
 
+  BANANA REPUBLIC
+     55  SUSTAINABILITY        ?   0d ago  brand homepage
+
   J CREW
      55  PRIVACY               ?   0d ago  brand homepage
 
   LULULEMON
      33  SALEONSALE          30%   6d ago  tiktok (search)
+     24  VERIFIED            30%  10d ago  web search
+     24  SAVE                30%  10d ago  web search
 → Nordstrom Rack                 0 listings →   0 match your brands/style
 → Gilt                           0 listings →   0 match your brands/style
 → Nordstrom (sale)               0 listings →   0 match your brands/style
@@ -79,7 +84,7 @@ Call log:
   - navigating to "https://shop.lululemon.com/c/men-we-made-too-much/n1nrqwznskl", waiting until "domcontentloaded"
 
 → Vuori                          0 listings →   0 match your brands/style
-→ FRAME                        320 listings → 160 match your brands/style
+→ FRAME                        319 listings → 159 match your brands/style
 → rag & bone                     0 listings →   0 match your brands/style
 → AG Jeans                     195 listings → 111 match your brands/style
 → Theory                         0 listings →   0 match your brands/style
@@ -103,23 +108,24 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          227 listings →  97 match your brands/style
+→ Alo                          220 listings →  95 match your brands/style
 
 Top deals:
+  [71] Frame — Drawstring Linen Pants -- Rinse: $134 (was $268) @ FRAME
   [64] Alo — Chill Crew Neck Pullover - Mushroom: $75 (was $108) @ Alo
   [64] Alo — Conquer Reform Long Sleeve With Hood - Mushroom: $75 (was $108) @ Alo
-  [64] Alo — Conquer Reform Long Sleeve With Hood - Marathon Blue: $75 (was $108) @ Alo
-  [46] Frame — Drawstring Linen Pants -- Rinse: $134 (was $268) @ FRAME
+  [57] Frame — Long Sleeve Shirt Sweater -- Anthracite: $298 (was $498) @ FRAME
+  [57] Frame — Lightweight Cashmere Blend Sweater -- Off White: $298 (was $498) @ FRAME
+  [53] Frame — Duo Fold Long Sleeve Crew -- Heather Olive Green: $34 (was $138) @ FRAME
+  [50] Frame — Fine Gauge V-Neck Sweater -- Black: $313 (was $448) @ FRAME
+  [49] Frame — Half Zip Pique Polo -- Pale Blue: $118 (was $198) @ FRAME
+  [45] Frame — The Straight Jean -- Sunroof: $107 (was $268) @ FRAME
+  [42] Frame — Classic Denim Shirt -- Whisper Sky: $187 (was $268) @ FRAME
+  [42] Frame — Textured Long Sleeve Shirt -- Dusty Beige: $187 (was $268) @ FRAME
+  [42] Frame — Relaxed Jean -- Minimal: $194 (was $278) @ FRAME
+  [42] Frame — Polo Sweater -- Dark Navy: $208 (was $298) @ FRAME
   [41] Frame — Pyjama Pants -- Beige Stripe: $134 (was $268) @ FRAME
-  [39] Alo — Block Pant - Black: $76 (was $128) @ Alo
-  [34] Alo — Scholar Straight Leg Sweatpant - Mushroom Heather: $131 (was $188) @ Alo
-  [32] Frame — Long Sleeve Shirt Sweater -- Anthracite: $298 (was $498) @ FRAME
-  [32] Frame — Lightweight Cashmere Blend Sweater -- Off White: $298 (was $498) @ FRAME
-  [32] Alo — Cargo Ripstop Trouser - Black: $82 (was $118) @ Alo
-  [32] Alo — Micro Waffle Fast Break Jogger - Black: $89 (was $128) @ Alo
-  [32] Alo — Edition Sueded Pant - Espresso: $89 (was $128) @ Alo
-  [32] Alo — Edition Sueded Pant - Black: $89 (was $128) @ Alo
-  [28] Frame — Duo Fold Long Sleeve Crew -- Heather Olive Green: $34 (was $138) @ FRAME
-  [27] Ag — Reggie 360° Jean: $158 (was $225) @ AG Jeans
+  [40] Frame — Heavyweight Classic Fit Tee -- Noir: $98 @ FRAME
 
 Full report: docs/index.html
+Alerted on 1 new deal(s).
