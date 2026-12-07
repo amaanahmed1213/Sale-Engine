@@ -1,6 +1,6 @@
     reddit: failed (HTTPError)
     homepage: failed (Error)
-  lululemon        2 sightings
+  lululemon        10 sightings
     reddit: failed (HTTPError)
   vuori            0 sightings
     reddit: failed (HTTPError)
@@ -39,8 +39,14 @@ Codes (confidence · % · last seen · where):
      55  PRIVACY               ?   0d ago  brand homepage
 
   LULULEMON
-     24  LULULEMON           30%  10d ago  web search  ← NEW
-     24  UNLOCK              30%  10d ago  web search
+     27  DECEMBER            40%  10d ago  web search  ← NEW
+     27  BF40                  ?  10d ago  instagram (search)  ← NEW
+     24  SAVE                30%  10d ago  web search
+     24  FOLLOW                ?  10d ago  web search  ← NEW
+     24  DISCOVER              ?  10d ago  web search  ← NEW
+     24  BF2026              30%  10d ago  instagram (search)  ← NEW
+     24  AAADSAVANNAH10        ?  10d ago  instagram (search)
+     24  KALYNK10              ?  10d ago  instagram (search)  ← NEW
 → Nordstrom Rack                 0 listings →   0 match your brands/style
 → Gilt                           0 listings →   0 match your brands/style
 → Nordstrom (sale)               0 listings →   0 match your brands/style
@@ -107,7 +113,7 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          188 listings →  82 match your brands/style
+→ Alo                          186 listings →  81 match your brands/style
 
 Top deals:
   [71] Frame — Drawstring Linen Pants -- Rinse: $134 (was $268) @ FRAME
