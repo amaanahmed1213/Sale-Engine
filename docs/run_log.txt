@@ -83,7 +83,7 @@ Call log:
   - navigating to "https://shop.lululemon.com/c/men-we-made-too-much/n1nrqwznskl", waiting until "domcontentloaded"
 
 → Vuori                          0 listings →   0 match your brands/style
-→ FRAME                        320 listings → 160 match your brands/style
+→ FRAME                        269 listings → 129 match your brands/style
 → rag & bone                     0 listings →   0 match your brands/style
 → AG Jeans                     195 listings → 111 match your brands/style
 → Theory                         0 listings →   0 match your brands/style
@@ -107,14 +107,13 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          185 listings →  81 match your brands/style
+→ Alo                          183 listings →  80 match your brands/style
 
 Top deals:
   [71] Frame — Drawstring Linen Pants -- Rinse: $134 (was $268) @ FRAME
   [65] Alo — Triumph Raglan Tee - Green Olive: $46 (was $58) @ Alo
   [65] Alo — Triumph Tee - Burgundy: $46 (was $58) @ Alo
   [64] Alo — Chill Crew Neck Pullover - Mushroom: $75 (was $108) @ Alo
-  [57] Frame — Lightweight Cashmere Blend Sweater -- Off White: $298 (was $498) @ FRAME
   [57] Frame — Long Sleeve Shirt Sweater -- Anthracite: $298 (was $498) @ FRAME
   [53] Frame — Duo Fold Long Sleeve Crew -- Heather Olive Green: $34 (was $138) @ FRAME
   [50] Frame — Fine Gauge V-Neck Sweater -- Black: $313 (was $448) @ FRAME
@@ -124,6 +123,7 @@ Top deals:
   [42] Frame — Textured Long Sleeve Shirt -- Dusty Beige: $187 (was $268) @ FRAME
   [42] Frame — Relaxed Jean -- Minimal: $194 (was $278) @ FRAME
   [42] Frame — Polo Sweater -- Dark Navy: $208 (was $298) @ FRAME
-  [41] Frame — Pyjama Pants -- Beige Stripe: $134 (was $268) @ FRAME
+  [40] Frame — Heavyweight Classic Fit Tee -- Blanc: $98 @ FRAME
+  [40] Frame — Heavyweight Classic Fit Tee -- Noir: $98 @ FRAME
 
 Full report: docs/index.html
