@@ -107,12 +107,10 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          176 listings →  82 match your brands/style
+→ Alo                          162 listings →  77 match your brands/style
 
 Top deals:
   [71] Frame — Drawstring Linen Pants -- Rinse: $134 (was $268) @ FRAME
-  [65] Alo — Triumph Raglan Tee - Green Olive: $46 (was $58) @ Alo
-  [65] Alo — Triumph Tee - Burgundy: $46 (was $58) @ Alo
   [64] Alo — Chill Crew Neck Pullover - Mushroom: $75 (was $108) @ Alo
   [57] Frame — Long Sleeve Shirt Sweater -- Anthracite: $298 (was $498) @ FRAME
   [53] Frame — Duo Fold Long Sleeve Crew -- Heather Olive Green: $34 (was $138) @ FRAME
@@ -125,5 +123,7 @@ Top deals:
   [42] Frame — Polo Sweater -- Dark Navy: $208 (was $298) @ FRAME
   [40] Frame — Heavyweight Classic Fit Tee -- Blanc: $98 @ FRAME
   [40] Frame — Heavyweight Classic Fit Tee -- Noir: $98 @ FRAME
+  [35] Alo — Domain Rib Knit Crew Sweater - Gravel: $150 (was $188) @ Alo
+  [33] Frame — The Lightweight Tee -- Antique Beige: $68 (was $98) @ FRAME
 
 Full report: docs/index.html
