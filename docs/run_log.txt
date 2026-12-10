@@ -79,9 +79,9 @@ Call log:
   - navigating to "https://shop.lululemon.com/c/men-we-made-too-much/n1nrqwznskl", waiting until "domcontentloaded"
 
 → Vuori                          0 listings →   0 match your brands/style
-→ FRAME                        208 listings → 100 match your brands/style
+→ FRAME                        225 listings → 113 match your brands/style
 → rag & bone                     0 listings →   0 match your brands/style
-→ AG Jeans                     195 listings → 111 match your brands/style
+→ AG Jeans                     476 listings → 336 match your brands/style
 → Theory                         0 listings →   0 match your brands/style
 → Ralph Lauren                   0 listings →   0 match your brands/style
 → Banana Republic                0 listings →   0 match your brands/style
@@ -103,23 +103,23 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          156 listings →  76 match your brands/style
+→ Alo                          153 listings →  75 match your brands/style
 
 Top deals:
+  [80] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
+  [80] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
+  [80] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
+  [80] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
+  [72] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
+  [72] Ag — Bryce Crew: $55 (was $78) @ AG Jeans
+  [72] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
   [71] Frame — Drawstring Linen Pants -- Rinse: $134 (was $268) @ FRAME
   [64] Alo — Chill Crew Neck Pullover - Mushroom: $75 (was $108) @ Alo
   [57] Frame — Long Sleeve Shirt Sweater -- Anthracite: $298 (was $498) @ FRAME
-  [53] Frame — Duo Fold Long Sleeve Crew -- Heather Olive Green: $34 (was $138) @ FRAME
-  [50] Frame — Fine Gauge V-Neck Sweater -- Black: $313 (was $448) @ FRAME
-  [49] Frame — Half Zip Pique Polo -- Pale Blue: $118 (was $198) @ FRAME
-  [45] Frame — The Straight Jean -- Sunroof: $107 (was $268) @ FRAME
-  [42] Frame — Classic Denim Shirt -- Whisper Sky: $187 (was $268) @ FRAME
-  [42] Frame — Textured Long Sleeve Shirt -- Dusty Beige: $187 (was $268) @ FRAME
-  [42] Frame — Polo Sweater -- Dark Navy: $208 (was $298) @ FRAME
-  [40] Frame — Heavyweight Classic Fit Tee -- Blanc: $98 @ FRAME
-  [40] Frame — Heavyweight Classic Fit Tee -- Noir: $98 @ FRAME
-  [35] Alo — Domain Rib Knit Crew Sweater - Gravel: $150 (was $188) @ Alo
-  [33] Frame — The Lightweight Tee -- Antique Beige: $68 (was $98) @ FRAME
-  [33] Frame — The Lightweight Tee -- Deep Olive: $68 (was $98) @ FRAME
+  [57] Ag — Tellis Jean: $151 (was $215) @ AG Jeans
+  [57] Ag — Graduate 360° Jean: $151 (was $215) @ AG Jeans
+  [57] Ag — Graduate Jean: $151 (was $215) @ AG Jeans
+  [57] Ag — Tellis 360° Jean: $151 (was $215) @ AG Jeans
+  [57] Ag — Everett 360° Jean: $151 (was $215) @ AG Jeans
 
 Full report: docs/index.html
