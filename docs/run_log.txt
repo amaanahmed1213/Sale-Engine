@@ -79,7 +79,7 @@ Call log:
   - navigating to "https://shop.lululemon.com/c/men-we-made-too-much/n1nrqwznskl", waiting until "domcontentloaded"
 
 → Vuori                          0 listings →   0 match your brands/style
-→ FRAME                        269 listings → 129 match your brands/style
+→ FRAME                        208 listings → 100 match your brands/style
 → rag & bone                     0 listings →   0 match your brands/style
 → AG Jeans                     195 listings → 111 match your brands/style
 → Theory                         0 listings →   0 match your brands/style
@@ -103,7 +103,7 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          160 listings →  77 match your brands/style
+→ Alo                          156 listings →  76 match your brands/style
 
 Top deals:
   [71] Frame — Drawstring Linen Pants -- Rinse: $134 (was $268) @ FRAME
@@ -115,11 +115,11 @@ Top deals:
   [45] Frame — The Straight Jean -- Sunroof: $107 (was $268) @ FRAME
   [42] Frame — Classic Denim Shirt -- Whisper Sky: $187 (was $268) @ FRAME
   [42] Frame — Textured Long Sleeve Shirt -- Dusty Beige: $187 (was $268) @ FRAME
-  [42] Frame — Relaxed Jean -- Minimal: $194 (was $278) @ FRAME
   [42] Frame — Polo Sweater -- Dark Navy: $208 (was $298) @ FRAME
   [40] Frame — Heavyweight Classic Fit Tee -- Blanc: $98 @ FRAME
   [40] Frame — Heavyweight Classic Fit Tee -- Noir: $98 @ FRAME
   [35] Alo — Domain Rib Knit Crew Sweater - Gravel: $150 (was $188) @ Alo
   [33] Frame — The Lightweight Tee -- Antique Beige: $68 (was $98) @ FRAME
+  [33] Frame — The Lightweight Tee -- Deep Olive: $68 (was $98) @ FRAME
 
 Full report: docs/index.html
