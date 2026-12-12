@@ -1,6 +1,6 @@
     reddit: failed (HTTPError)
     homepage: failed (Error)
-  lululemon        0 sightings
+  lululemon        2 sightings
     reddit: failed (HTTPError)
   vuori            0 sightings
     reddit: failed (HTTPError)
@@ -37,6 +37,10 @@ Codes (confidence · % · last seen · where):
 
   J CREW
      55  PRIVACY               ?   0d ago  brand homepage
+
+  LULULEMON
+     24  VERIFIED            30%  10d ago  web search
+     24  SAVE                30%  10d ago  web search
 → Nordstrom Rack                 0 listings →   0 match your brands/style
 → Gilt                           0 listings →   0 match your brands/style
 → Nordstrom (sale)               0 listings →   0 match your brands/style
@@ -79,9 +83,33 @@ Call log:
   - navigating to "https://shop.lululemon.com/c/men-we-made-too-much/n1nrqwznskl", waiting until "domcontentloaded"
 
 → Vuori                          0 listings →   0 match your brands/style
-→ FRAME                        225 listings → 113 match your brands/style
+→ FRAME                         failed: HTTPError: 403 Client Error: Forbidden for url: https://frame-store.com/collections/mens-sale/product
+Traceback (most recent call last):
+  File "/home/runner/work/Sale-Engine/Sale-Engine/run.py", line 86, in cmd_scan
+    raw = fetch_source(src)
+          ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Sale-Engine/Sale-Engine/run.py", line 72, in fetch_source
+    return shopify.fetch(src)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Sale-Engine/Sale-Engine/engine/sources/shopify.py", line 32, in fetch
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://frame-store.com/collections/mens-sale/products.json?limit=250&page=1
 → rag & bone                     0 listings →   0 match your brands/style
-→ AG Jeans                     476 listings → 336 match your brands/style
+→ AG Jeans                      failed: HTTPError: 403 Client Error: Forbidden for url: https://www.agjeans.com/collections/mens-sale/product
+Traceback (most recent call last):
+  File "/home/runner/work/Sale-Engine/Sale-Engine/run.py", line 86, in cmd_scan
+    raw = fetch_source(src)
+          ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Sale-Engine/Sale-Engine/run.py", line 72, in fetch_source
+    return shopify.fetch(src)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Sale-Engine/Sale-Engine/engine/sources/shopify.py", line 32, in fetch
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.agjeans.com/collections/mens-sale/products.json?limit=250&page=1
 → Theory                         0 listings →   0 match your brands/style
 → Ralph Lauren                   0 listings →   0 match your brands/style
 → Banana Republic                0 listings →   0 match your brands/style
@@ -103,23 +131,20 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          153 listings →  76 match your brands/style
+→ Alo                           failed: HTTPError: 403 Client Error: Forbidden for url: https://www.aloyoga.com/collections/mens-sale/product
+Traceback (most recent call last):
+  File "/home/runner/work/Sale-Engine/Sale-Engine/run.py", line 86, in cmd_scan
+    raw = fetch_source(src)
+          ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Sale-Engine/Sale-Engine/run.py", line 72, in fetch_source
+    return shopify.fetch(src)
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Sale-Engine/Sale-Engine/engine/sources/shopify.py", line 32, in fetch
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.aloyoga.com/collections/mens-sale/products.json?limit=250&page=1
 
 Top deals:
-  [80] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
-  [80] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
-  [80] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
-  [80] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
-  [72] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
-  [72] Ag — Bryce Crew: $55 (was $78) @ AG Jeans
-  [72] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
-  [71] Frame — Drawstring Linen Pants -- Rinse: $134 (was $268) @ FRAME
-  [64] Alo — Chill Crew Neck Pullover - Mushroom: $75 (was $108) @ Alo
-  [57] Frame — Long Sleeve Shirt Sweater -- Anthracite: $298 (was $498) @ FRAME
-  [57] Ag — Tellis Jean: $151 (was $215) @ AG Jeans
-  [57] Ag — Graduate 360° Jean: $151 (was $215) @ AG Jeans
-  [57] Ag — Graduate Jean: $151 (was $215) @ AG Jeans
-  [57] Ag — Tellis 360° Jean: $151 (was $215) @ AG Jeans
-  [57] Ag — Everett 360° Jean: $151 (was $215) @ AG Jeans
 
 Full report: docs/index.html
