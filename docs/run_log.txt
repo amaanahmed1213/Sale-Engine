@@ -14,7 +14,7 @@
     reddit: failed (HTTPError)
   ralph lauren     0 sightings
     reddit: failed (HTTPError)
-  banana republic  1 sightings
+  banana republic  0 sightings
     reddit: failed (HTTPError)
   quince           0 sightings
     reddit: failed (HTTPError)
@@ -31,9 +31,6 @@
   vince            0 sightings
 
 Codes (confidence · % · last seen · where):
-
-  BANANA REPUBLIC
-     55  SUSTAINABILITY        ?   0d ago  brand homepage
 
   J CREW
      55  PRIVACY               ?   0d ago  brand homepage
@@ -79,7 +76,7 @@ Call log:
   - navigating to "https://shop.lululemon.com/c/men-we-made-too-much/n1nrqwznskl", waiting until "domcontentloaded"
 
 → Vuori                          0 listings →   0 match your brands/style
-→ FRAME                        224 listings → 113 match your brands/style
+→ FRAME                        223 listings → 112 match your brands/style
 → rag & bone                     0 listings →   0 match your brands/style
 → AG Jeans                     476 listings → 336 match your brands/style
 → Theory                         0 listings →   0 match your brands/style
@@ -103,7 +100,7 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          140 listings →  71 match your brands/style
+→ Alo                          138 listings →  69 match your brands/style
 
 Top deals:
   [80] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
@@ -114,12 +111,12 @@ Top deals:
   [72] Ag — Bryce Crew: $55 (was $78) @ AG Jeans
   [72] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
   [71] Frame — Drawstring Linen Pants -- Rinse: $134 (was $268) @ FRAME
-  [64] Alo — Chill Crew Neck Pullover - Mushroom: $75 (was $108) @ Alo
   [57] Frame — Long Sleeve Shirt Sweater -- Anthracite: $298 (was $498) @ FRAME
   [57] Ag — Tellis Jean: $151 (was $215) @ AG Jeans
   [57] Ag — Graduate 360° Jean: $151 (was $215) @ AG Jeans
   [57] Ag — Graduate Jean: $151 (was $215) @ AG Jeans
   [57] Ag — Tellis 360° Jean: $151 (was $215) @ AG Jeans
   [57] Ag — Everett 360° Jean: $151 (was $215) @ AG Jeans
+  [57] Ag — Everett Jean: $158 (was $225) @ AG Jeans
 
 Full report: docs/index.html
