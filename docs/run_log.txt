@@ -100,23 +100,23 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          130 listings →  67 match your brands/style
+→ Alo                          127 listings →  67 match your brands/style
 
 Top deals:
-  [77] Frame — Drawstring Linen Pants -- Rinse: $107 (was $268) @ FRAME
-  [71] Frame — Classic Denim Shirt -- Whisper Sky: $134 (was $268) @ FRAME
-  [70] Frame — Long Sleeve Shirt Sweater -- Anthracite: $174 (was $498) @ FRAME
   [65] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [65] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [65] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [65] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
-  [64] Frame — Fine Gauge V-Neck Sweater -- Black: $224 (was $448) @ FRAME
-  [62] Frame — Polo Sweater -- Dark Navy: $119 (was $298) @ FRAME
+  [62] Frame — Drawstring Linen Pants -- Rinse: $107 (was $268) @ FRAME
   [57] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [57] Ag — Bryce Crew: $55 (was $78) @ AG Jeans
   [57] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
-  [56] Frame — Textured Long Sleeve Shirt -- Dusty Beige: $134 (was $268) @ FRAME
+  [56] Frame — Classic Denim Shirt -- Whisper Sky: $134 (was $268) @ FRAME
   [56] Frame — Denim Zip Trucker -- Breakpoint: $224 (was $448) @ FRAME
-  [56] Frame — Alpaca Blend Sweater -- Heather Beige: $274 (was $548) @ FRAME
+  [56] Ag — Reggie 360° Jean: $113 (was $225) @ AG Jeans
+  [56] Ag — Reggie Jean: $113 (was $225) @ AG Jeans
+  [56] Ag — Protégé Jean: $113 (was $225) @ AG Jeans
+  [56] Ag — Tellis Jean: $113 (was $225) @ AG Jeans
+  [56] Ag — Tellis 360° Jean: $113 (was $225) @ AG Jeans
 
 Full report: docs/index.html
