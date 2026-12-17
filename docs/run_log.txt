@@ -14,7 +14,7 @@
     reddit: failed (HTTPError)
   ralph lauren     0 sightings
     reddit: failed (HTTPError)
-  banana republic  1 sightings
+  banana republic  0 sightings
     reddit: failed (HTTPError)
   quince           0 sightings
     reddit: failed (HTTPError)
@@ -31,9 +31,6 @@
   vince            0 sightings
 
 Codes (confidence · % · last seen · where):
-
-  BANANA REPUBLIC
-     55  SUSTAINABILITY        ?   0d ago  brand homepage
 
   J CREW
      55  PRIVACY               ?   0d ago  brand homepage
