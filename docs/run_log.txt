@@ -14,7 +14,7 @@
     reddit: failed (HTTPError)
   ralph lauren     0 sightings
     reddit: failed (HTTPError)
-  banana republic  0 sightings
+  banana republic  1 sightings
     reddit: failed (HTTPError)
   quince           0 sightings
     reddit: failed (HTTPError)
@@ -31,6 +31,9 @@
   vince            0 sightings
 
 Codes (confidence · % · last seen · where):
+
+  BANANA REPUBLIC
+     55  SUSTAINABILITY        ?   0d ago  brand homepage
 
   J CREW
      55  PRIVACY               ?   0d ago  brand homepage
@@ -76,7 +79,7 @@ Call log:
   - navigating to "https://shop.lululemon.com/c/men-we-made-too-much/n1nrqwznskl", waiting until "domcontentloaded"
 
 → Vuori                          0 listings →   0 match your brands/style
-→ FRAME                        264 listings → 127 match your brands/style
+→ FRAME                        265 listings → 128 match your brands/style
 → rag & bone                     0 listings →   0 match your brands/style
 → AG Jeans                     477 listings → 336 match your brands/style
 → Theory                         0 listings →   0 match your brands/style
@@ -120,4 +123,3 @@ Top deals:
   [56] Ag — Tellis 360° Jean: $113 (was $225) @ AG Jeans
 
 Full report: docs/index.html
-Alerted on 1 new deal(s).
