@@ -103,7 +103,7 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          145 listings →  72 match your brands/style
+→ Alo                          139 listings →  70 match your brands/style
 
 Top deals:
   [71] Frame — Relaxed Jean -- Minimal: $139 (was $278) @ FRAME
@@ -111,7 +111,6 @@ Top deals:
   [65] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [65] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [65] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
-  [64] Alo — Chill Crew Neck Pullover - Mushroom: $75 (was $108) @ Alo
   [57] Ag — Wesley Crew: $55 (was $78) @ AG Jeans
   [57] Ag — Bryce Crew: $55 (was $78) @ AG Jeans
   [57] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
@@ -121,5 +120,6 @@ Top deals:
   [56] Ag — Reggie Jean: $113 (was $225) @ AG Jeans
   [56] Ag — Protégé Jean: $113 (was $225) @ AG Jeans
   [56] Ag — Tellis Jean: $113 (was $225) @ AG Jeans
+  [56] Ag — Tellis 360° Jean: $113 (was $225) @ AG Jeans
 
 Full report: docs/index.html
