@@ -1,6 +1,6 @@
     reddit: failed (HTTPError)
     homepage: failed (Error)
-  lululemon        0 sightings
+  lululemon        5 sightings
     reddit: failed (HTTPError)
   vuori            0 sightings
     reddit: failed (HTTPError)
@@ -37,6 +37,12 @@ Codes (confidence · % · last seen · where):
 
   J CREW
      55  PRIVACY               ?   0d ago  brand homepage
+
+  LULULEMON
+     27  DECEMBER            30%  10d ago  web search
+     24  FOLLOW                ?  10d ago  web search
+     24  CHRISTMAS           10%  10d ago  web search  ← NEW
+     24  MOLLY20               ?  10d ago  instagram (search)  ← NEW
 → Nordstrom Rack                 0 listings →   0 match your brands/style
 → Gilt                           0 listings →   0 match your brands/style
 → Nordstrom (sale)               0 listings →   0 match your brands/style
@@ -79,7 +85,7 @@ Call log:
   - navigating to "https://shop.lululemon.com/c/men-we-made-too-much/n1nrqwznskl", waiting until "domcontentloaded"
 
 → Vuori                          0 listings →   0 match your brands/style
-→ FRAME                        300 listings → 153 match your brands/style
+→ FRAME                        296 listings → 150 match your brands/style
 → rag & bone                     0 listings →   0 match your brands/style
 → AG Jeans                     244 listings → 144 match your brands/style
 → Theory                         0 listings →   0 match your brands/style
@@ -103,23 +109,23 @@ requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.
 → Buck Mason                     0 listings →   0 match your brands/style
 → J.Crew                         0 listings →   0 match your brands/style
 → Vince                          0 listings →   0 match your brands/style
-→ Alo                          131 listings →  69 match your brands/style
+→ Alo                          132 listings →  68 match your brands/style
 
 Top deals:
   [71] Frame — Relaxed Jean -- Minimal: $139 (was $278) @ FRAME
   [57] Ag — Bryce Crew: $62 (was $88) @ AG Jeans
-  [56] Frame — Classic Denim Shirt -- Whisper Sky: $134 (was $268) @ FRAME
   [56] Frame — Denim Zip Trucker -- Breakpoint: $224 (was $448) @ FRAME
   [55] Frame — Long Sleeve Shirt Sweater -- Anthracite: $174 (was $498) @ FRAME
   [50] Frame — Retro Polo Sweater -- Soft Taupe: $383 (was $548) @ FRAME
   [49] Frame — Denim Shirt Jacket -- Sharp: $166 (was $278) @ FRAME
   [49] Frame — Fine Gauge V-Neck Sweater -- Black: $224 (was $448) @ FRAME
   [45] Frame — The Straight Jean -- Camping: $107 (was $268) @ FRAME
-  [45] Frame — The Straight Jean -- Sunroof: $107 (was $268) @ FRAME
   [41] Frame — Alpaca Blend Sweater -- Heather Beige: $274 (was $548) @ FRAME
   [40] Frame — Heavyweight Classic Fit Tee -- Noir: $98 @ FRAME
-  [40] Alo — Conquer Reform Long Sleeve With Hood - Woodrose: $64 (was $108) @ Alo
   [38] Frame — Duo Fold Long Sleeve Crew -- Heather Olive Green: $34 (was $138) @ FRAME
   [33] Frame — The Lightweight Tee -- Deep Brown: $68 (was $98) @ FRAME
+  [33] Frame — The Lightweight Tee -- Antique Green: $68 (was $98) @ FRAME
+  [32] Frame — The Lightweight Tee -- Deep Olive: $49 (was $98) @ FRAME
+  [32] Frame — The Lightweight Tee -- Warm Mauve: $49 (was $98) @ FRAME
 
 Full report: docs/index.html
